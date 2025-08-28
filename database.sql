@@ -18,3 +18,5 @@ INSERT INTO vehiculos (marca, modelo, color, placa) VALUES
     ('Kia','Sportage','rojo','ABC-333');
 
 SELECT * FROM vehiculos;
+
+//Hola
